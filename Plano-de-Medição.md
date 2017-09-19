@@ -1,5 +1,23 @@
 # Sumário
 
+- [1. Objetivos](#1-objetivos)
+  * [1.1 Objetivos Estratégicos](#11-objetivos-estrat-gicos)
+  * [1.2 Objetivos de Medição](#12-objetivos-de-medi--o)
+    + [1.2.1 Analisar a produtividade das equipes](#121-analisar-a-produtividade-das-equipes)
+    + [1.2.2 Analisar qualidade de entrega do software](#122-analisar-qualidade-de-entrega-do-software)
+    + [1.2.3 Avaliar qualidade da entrega do software](#123-avaliar-qualidade-da-entrega-do-software)
+    + [1.2.4 Analisar alinhamento da documentação com o código](#124-analisar-alinhamento-da-documenta--o-com-o-c-digo)
+- [2. Questões](#2-quest-es)
+  * [2.1 Questões do Objetivo 01](#21-quest-es-do-objetivo-01)
+  * [2.2 Questões do Objetivo 02](#22-quest-es-do-objetivo-02)
+  * [2.3 Questões do Objetivo 03](#23-quest-es-do-objetivo-03)
+  * [2.4 Questões do Objetivo 04](#24-quest-es-do-objetivo-04)
+- [3. Métricas](#3-m-tricas)
+  * [3.1 Objetivo 01](#31-objetivo-01)
+  * [3.2 Objetivo 02](#32-objetivo-02)
+  * [3.3 Objetivo 03](#33-objetivo-03)
+  * [3.4 Objetivo 04](#34-objetivo-04)
+
 # 1. Objetivos
 
 ## 1.1 Objetivos Estratégicos
