@@ -5,7 +5,7 @@
 | **Nome** | **Matrícula** | **Github** |
 | :------: | :-----------: | :--------: |
 | André de Sousa | 150005521 | @andre-filho |
-| Clinton Hudson | 170160181 | @clintonhudson |
+| Clinton Hudson | 170160181 | @clintonhud |
 | Emanoel Belchior | 140059733 | @nukdown |
 | Ícaro Pereira | 150129807 | @icarooliv |
 | Lucas Midley | 130122254 | @lucasmidlhey |
