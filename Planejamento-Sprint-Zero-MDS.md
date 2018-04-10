@@ -2,6 +2,9 @@
 **Data inicio:** 9/04
 **Data de término:** 15/04  
 
+## Bem vindos
+Olá time **Ipê Roxo**, não sei o quão acostumados vocês estÃ£o com a utilização de **Issues** no GitHub, mas sugiro que leiam [Mastering Issues](https://guides.github.com/features/issues/), pois nossa comunicação vai ser principalmente através das **Issues**. Nós monitores(@matheusbsilva e @nukdown) vamos orientar vocês durante a disciplina, e estaremos observando o trabalho de vocês através do repositório, para manter a rastreabilidade e a transparência do progresso todas as tarefas planejadas por vocês devem ser documentadas em **Issues**, tomem como exemplo os repositórios disponíveis na organização [fga-gpp-mds](https://github.com/fga-gpp-mds/). Além de documentar as tarefas dessa maneira, sugiro que usem a extensão [ZenHub](https://www.zenhub.com/) para montar o **quadro [kanban](https://www.devmedia.com.br/kanban-4-passos-para-implementar-em-uma-equipe/30218)**.
+
 ## O que vocês precisam entregar
 Nessa primeira Sprint vocês precisam entender o contexto do problema que será resolvido, além de adquirir os conhecimentos básicos para iniciar o desenvolvimento. Os seguintes pontos devem ser completados:
 ### Horarios
